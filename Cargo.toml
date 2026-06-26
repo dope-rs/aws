@@ -1,0 +1,31 @@
+[package]
+name = "dope-aws"
+version = "0.1.0"
+edition = "2024"
+description = "All-dope, zero-tokio AWS client"
+license = "MIT"
+repository = "https://github.com/dope-rs/aws"
+readme = "README.md"
+
+[dependencies]
+dope = "0.5"
+dope-gen = "0.5"
+dope-tls = "0.6"
+shin = "0.3"
+pin-project = "1"
+
+sha2 = "0.11"
+hmac = "0.13"
+serde_json = "1"
+
+[dev-dependencies]
+
+[lints.rust]
+rust_2024_compatibility = { level = "warn", priority = -1 }
+unsafe_op_in_unsafe_fn = "deny"
+unreachable_pub = "deny"
+unused_imports = "deny"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+missing_safety_doc = "allow"
